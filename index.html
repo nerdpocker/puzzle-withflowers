@@ -259,7 +259,7 @@ function openGift(){
   ['gmsg','ghint','pull'].forEach(function(i){$(i).classList.add('hidden')});
   if(!GF)GF=initGift();
   GF.reset();cancelAnimationFrame(graf);
-  [].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='From @Gaanggers \u00b7 Made for '+PARTNER});
+  [].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='From @Gaanggers});
   (function loop(){graf=requestAnimationFrame(loop);GF.frame()})();
 }
 function closeGift(){cancelAnimationFrame(graf);$('gift').classList.add('hidden');start(0)}
