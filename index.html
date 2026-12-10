@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Heart Puzzle @Gaanggers</title>
+<title>Heart Puzzle</title>
 <meta name="claude:search" content="Heart Puzzle is a romantic jigsaw mini-game. Drag the scattered pieces into the grid to rebuild a heart, then pull the ribbon on a 3D heart-shaped gift box to reveal a flower bouquet and a love message. Made as a gift by @Gaanggers.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700&family=Caveat:wght@500;700&display=swap">
@@ -65,7 +65,7 @@ button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-vi
 #gc{position:fixed;inset:0;height:100%;width:100%;touch-action:none;display:block}
 #ghint{color:#ffe3ec;font-weight:700;margin:0 0 12px;animation:pulse 1.6s ease-in-out infinite}
 #gift>*:not(#gc){position:relative;z-index:1}
-#gift.reading{overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;justify-content:flex-start;padding-top:calc(env(safe-area-inset-top,0px) + 50vh);padding-top:calc(env(safe-area-inset-top,0px) + 50svh);scrollbar-width:none}
+#gift.reading{overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;justify-content:flex-start;padding-bottom:calc(130px + env(safe-area-inset-bottom,0px));padding-top:calc(env(safe-area-inset-top,0px) + 50vh);padding-top:calc(env(safe-area-inset-top,0px) + 50svh);scrollbar-width:none}
 #gift.reading::-webkit-scrollbar{display:none}
 #gmsg{position:relative;display:flex;flex-direction:column;flex:none;height:auto;min-height:0;max-width:400px;width:100%;margin-top:28px;background:#fff6f8;color:#4a1235;border-radius:22px;box-shadow:0 10px 0 #0003,0 24px 40px #0005;animation:rise .6s cubic-bezier(.2,.9,.3,1)}
 .seal{position:absolute;left:50%;top:-26px;width:56px;height:56px;margin-left:-28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f2698d,#b3173f 70%);box-shadow:0 4px 0 #7d0f2c,0 8px 14px #0004;display:grid;place-items:center;z-index:2}
@@ -106,7 +106,7 @@ button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-vi
 </main>
 <div id="gift" class="hidden">
   <canvas id="gc" aria-label="Heart-shaped gift box"></canvas>
-  <div id="ghint" class="hidden">Pull the ribbon down</div>
+  <div id="ghint" class="hidden">Pull the ribbon down 🎀</div>
   <button class="b hidden" id="pull">Pull ribbon</button>
   <div id="gmsg" class="hidden"><div class="seal" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#8f1235"/></svg></div><div class="paper" id="gscroll"><div id="gtxt"></div><p class="credit"></p></div><div class="acts"><button class="b g" id="gagain">Play again</button></div></div>
 </div>
